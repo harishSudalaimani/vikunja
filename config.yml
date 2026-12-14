@@ -3,6 +3,7 @@ service:
   interface: ":3003"
   publicurl: "https://vikunja.kloudlab.in/"
   timezone: "Asia/Kolkata"
+  enableregistration: false
 
 database:
   type: "sqlite"
