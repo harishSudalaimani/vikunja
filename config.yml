@@ -1,0 +1,12 @@
+
+service:
+  interface: ":3003"
+  publicurl: "https://admin.kloudlab.in:3003/"
+  timezone: "Asia/Kolkata"
+
+database:
+  type: "sqlite"
+  path: "/data/data/dev.homedroid/files/home/appdata/vikunja/vikunja.db"
+
+files:
+  basepath: "/data/data/dev.homedroid/files/home/appdata/vikunja/files"
