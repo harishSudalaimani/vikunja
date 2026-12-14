@@ -1,0 +1,9 @@
+
+node_modules/
+.runtime/
+vikunja.zip
+*.db
+*.db-shm
+*.db-wal
+files/
+.env
